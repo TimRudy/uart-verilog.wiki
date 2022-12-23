@@ -1,14 +1,14 @@
 Welcome -
 
-FYI, This is closer to done as of Dec 18.
+FYI, This is closer to done as of Dec 18, Dec 23.
 
-The code is pretty complete, although I have 2-3 improvements I realize I can make. For example the transmitter is not parametrized for 2 stop bits, seems it should be.
+I like the code now, good to go.
 
-The plan for tests is the following:
+Completion for tests is the following:
 - Add a couple more
 - Create page that displays all the images of waveforms (selected ones) with pertinent description for each
 
 One more awesome thing:
-- Add it as an .ice device for Icestudio
+- Add an .ice device of this UART, to download, for Icestudio
 
-Give me until Christmas (or New Years Eve)
+Give me until New Years
