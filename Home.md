@@ -1,14 +1,13 @@
 Welcome -
 
-FYI, This is closer to done as of Dec 18, Dec 23.
+**Jan 5, 2023 Current notes**
 
-I like the code now, good to go.
+The code is good to go now. A couple of bug fixes completed end of 2022, and I checked over all the waveforms and filed them as base reference (see screenshots of some of the tests).
 
 Completion for tests is the following:
-- Add a couple more
-- Create page that displays all the images of waveforms (selected ones) with pertinent description for each
+- I might add a couple more, I am thinking of scenarios;  
+  one example: Receiver {done} & {busy} signals between one transaction and the next: Should {busy} drop, when should it, and does it test out correctly?
+- Create page displaying the images of waveforms (selected ones) with pertinent description for each
 
 One more awesome thing:
 - Add an .ice device of this UART, to download, for Icestudio
-
-Give me until New Years
