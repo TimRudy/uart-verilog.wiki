@@ -8,6 +8,7 @@ Completion for tests is the following:
 - I might add a couple more, I am thinking of scenarios;  
   one example: Receiver {done} & {busy} signals between one transaction and the next: Should {busy} drop, when should it, and does it test out correctly?
 - Create page displaying the images of waveforms (selected ones) with pertinent description for each
+- I have a code-coverage cross-reference too: it links conditionals/blocks in the code to the tests where that block applies
 
 One more awesome thing:
 - Add an .ice device of this UART, to download, for Icestudio
